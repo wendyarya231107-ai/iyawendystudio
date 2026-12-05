@@ -6,7 +6,7 @@
 /* ---------- PENGATURAN (ubah di sini) ---------- */
 const CONFIG = {
   brandName: 'iyawendystudio',
-  waNumber: '6281234567890',   // GANTI dengan nomor WhatsApp: awali 62, tanpa 0 dan tanpa +
+  waNumber: '6285600628646',   // GANTI dengan nomor WhatsApp: awali 62, tanpa 0 dan tanpa +
   waGreeting: 'Halo iyawendystudio, saya ingin konsultasi pembuatan website.'
 };
 
