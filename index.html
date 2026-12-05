@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>iyawendystudio — Website Design &amp; Development untuk Bisnis Lokal</title>
+  <meta name="description" content="iyawendystudio adalah studio pengembangan website untuk UMKM, coffee shop, restoran, bisnis lokal, dan personal brand. We build digital experiences.">
+  <meta name="theme-color" content="#171717">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="iyawendystudio — We build digital experiences.">
+  <meta property="og:description" content="Studio pengembangan website untuk UMKM, coffee shop, restoran, bisnis lokal, dan personal brand.">
+
+  <!-- Favicon sederhana (tanpa file tambahan) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23171717'/%3E%3Ctext x='32' y='44' font-size='36' text-anchor='middle' fill='%23E8C9A0' font-family='Georgia,serif'%3Ei%3C/text%3E%3C/svg%3E">
+
+  <!-- Font: Instrument Serif (judul) + Manrope (isi) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Menandai JavaScript aktif sebelum halaman tampil (untuk animasi) -->
+  <script>document.documentElement.classList.add('js');</script>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <a class="skip-link" href="#konten">Lewati ke konten</a>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#beranda" class="logo" aria-label="iyawendystudio, kembali ke beranda">iyawendy<span>studio</span></a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Navigasi utama">
+        <ul class="nav-links">
+          <li><a href="#beranda" class="nav-link">Beranda</a></li>
+          <li><a href="#layanan" class="nav-link">Layanan</a></li>
+          <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+          <li><a href="#tentang" class="nav-link">Tentang</a></li>
+          <li><a href="#kontak" class="nav-link">Kontak</a></li>
+        </ul>
+        <a href="#kontak" class="btn btn-sand nav-cta">Konsultasi</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="konten">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="beranda">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">We build digital experiences.</p>
+          <h1>Website yang membuat bisnismu <em>tampil meyakinkan.</em></h1>
+          <p class="hero-desc">iyawendystudio membantu UMKM, coffee shop, restoran, bisnis lokal, dan personal brand memiliki website yang rapi, cepat, dan nyaman dibuka dari HP maupun laptop.</p>
+
+          <div class="hero-actions">
+            <a href="#portfolio" class="btn btn-sand">Lihat Portfolio</a>
+            <a href="#kontak" class="btn btn-ghost-light">Konsultasi</a>
+          </div>
+
+          <ul class="hero-points">
+            <li>Desain responsif</li>
+            <li>Tampilan modern</li>
+            <li>Siap dipublikasikan</li>
+          </ul>
+        </div>
+
+        <!-- Visual: ilustrasi desain website (dibuat dengan HTML + CSS) -->
+        <div class="hero-visual" aria-hidden="true">
+          <div class="browser">
+            <div class="browser-bar">
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+              <span class="browser-url">brandkamu.com</span>
+            </div>
+            <div class="browser-body">
+              <div class="mock-nav">
+                <span class="mock-logo"></span>
+                <span class="mock-link"></span><span class="mock-link"></span><span class="mock-link"></span>
+                <span class="mock-pill"></span>
+              </div>
+              <div class="mock-hero">
+                <div class="mock-copy">
+                  <small>Brand Kamu</small>
+                  <strong>Tampil beda di dunia digital</strong>
+                  <span class="mock-line"></span>
+                  <span class="mock-line short"></span>
+                  <span class="mock-btn"></span>
+                </div>
+                <div class="mock-photo"></div>
+              </div>
+              <div class="mock-cards"><span></span><span></span><span></span></div>
+            </div>
+          </div>
+
+          <div class="phone">
+            <div class="phone-screen">
+              <span class="p-bar"></span>
+              <span class="p-img"></span>
+              <span class="p-line"></span>
+              <span class="p-line short"></span>
+              <span class="p-btn"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LAYANAN ============ -->
+    <section class="section section-light" id="layanan">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Layanan</p>
+          <h2>Website yang disesuaikan dengan kebutuhan bisnismu</h2>
+          <p>Setiap layanan mencakup Website Design dan Website Development, mulai dari tampilan sampai website siap online.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <span class="service-num">01</span>
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 14h8"/></svg>
+            </div>
+            <h3>Landing Page</h3>
+            <p>Satu halaman yang fokus pada satu tujuan: promosi produk, pendaftaran, atau pemesanan lewat WhatsApp.</p>
+            <a href="#kontak" class="service-link" data-service="Landing Page">Tanya layanan ini <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="service-card reveal" style="--d:80ms">
+            <span class="service-num">02</span>
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg>
+            </div>
+            <h3>Business Website</h3>
+            <p>Website profil usaha dengan beberapa halaman: tentang, layanan atau produk, dan kontak yang jelas.</p>
+            <a href="#kontak" class="service-link" data-service="Business Website">Tanya layanan ini <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-num">03</span>
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M7 3v7M4 3v5a3 3 0 0 0 6 0V3M7 11v10M17 3c-2 2-3 5-3 8h3v10"/></svg>
+            </div>
+            <h3>Restaurant Website</h3>
+            <p>Website untuk coffee shop dan restoran: menu, harga, galeri, jam buka, lokasi, dan tombol pemesanan.</p>
+            <a href="#kontak" class="service-link" data-service="Restaurant Website">Tanya layanan ini <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="service-card reveal" style="--d:80ms">
+            <span class="service-num">04</span>
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="8" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/><rect x="13" y="13" width="8" height="8" rx="1.5"/></svg>
+            </div>
+            <h3>Portfolio Website</h3>
+            <p>Website pribadi untuk personal brand, freelancer, atau kreator agar karya dan profilmu tampil profesional.</p>
+            <a href="#kontak" class="service-link" data-service="Portfolio Website">Tanya layanan ini <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PORTFOLIO ============ -->
+    <section class="section section-dark" id="portfolio">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Portfolio</p>
+          <h2>Proyek pertama kami</h2>
+          <p>Portfolio iyawendystudio masih tumbuh. Berikut proyek demo pertama yang bisa kamu lihat langsung.</p>
+        </div>
+
+        <article class="work reveal">
+          <a class="work-preview" href="https://website-coffe-shop.netlify.app" target="_blank" rel="noopener" aria-label="Buka demo website KOPI SENJA di tab baru">
+            <div class="browser-bar">
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+              <span class="browser-url">website-coffe-shop.netlify.app</span>
+            </div>
+            <div class="kopi-mock">
+              <div class="kopi-text">
+                <span class="kopi-logo">KOPI <b>SENJA</b></span>
+                <span class="kopi-title">Seduh Senja, <em>Nikmati Jeda.</em></span>
+                <span class="kopi-pills"><i></i><i></i></span>
+              </div>
+              <div class="kopi-arch">
+                <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=600&q=75"
+                     alt="Secangkir kopi pada tampilan demo website KOPI SENJA" loading="lazy">
+              </div>
+            </div>
+            <span class="work-hover">Kunjungi demo <span aria-hidden="true">↗</span></span>
+          </a>
+
+          <div class="work-info">
+            <p class="work-label">Demo Website · Kedai Kopi</p>
+            <h3>KOPI SENJA</h3>
+            <p>Demo website kedai kopi dengan tampilan hangat dan premium. Berisi hero section, tentang kedai, menu minuman dan makanan, galeri, informasi alamat dan jam buka, serta tombol pemesanan lewat WhatsApp.</p>
+
+            <ul class="tags">
+              <li>Restaurant Website</li>
+              <li>Responsive</li>
+              <li>HTML · CSS · JavaScript</li>
+            </ul>
+
+            <div class="work-actions">
+              <a href="https://website-coffe-shop.netlify.app" class="btn btn-sand" target="_blank" rel="noopener">Kunjungi Demo <span aria-hidden="true">↗</span></a>
+            </div>
+            <p class="work-note">KOPI SENJA adalah proyek demo untuk portofolio, bukan proyek klien.</p>
+          </div>
+        </article>
+
+        <div class="work-next reveal">
+          <div>
+            <h3>Proyek berikutnya bisa jadi milikmu</h3>
+            <p>Ceritakan kebutuhan websitemu, lalu kita diskusikan arah desain dan langkah pengerjaannya.</p>
+          </div>
+          <a href="#kontak" class="btn btn-ghost-light">Mulai Konsultasi</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TENTANG ============ -->
+    <section class="section section-light" id="tentang">
+      <div class="container about-grid">
+        <div class="about-text reveal">
+          <p class="eyebrow">Tentang</p>
+          <h2>Studio pengembangan website untuk bisnis yang ingin tampil lebih baik online</h2>
+          <p>iyawendystudio adalah studio pengembangan website yang fokus membantu UMKM, coffee shop, restoran, bisnis lokal, dan personal brand memiliki kehadiran digital yang profesional.</p>
+          <p>Kami mengutamakan desain yang bersih, tampilan yang nyaman di HP, dan proses kerja yang jelas dari awal sampai website dipublikasikan.</p>
+          <ul class="audience">
+            <li>UMKM</li>
+            <li>Coffee shop</li>
+            <li>Restoran</li>
+            <li>Bisnis lokal</li>
+            <li>Personal brand</li>
+          </ul>
+        </div>
+
+        <div class="values reveal">
+          <div class="value">
+            <h3>Desain bersih</h3>
+            <p>Tampilan minimalis yang fokus pada pesan utama bisnismu.</p>
+          </div>
+          <div class="value">
+            <h3>Responsif</h3>
+            <p>Nyaman dibuka dari iPhone, Android, tablet, dan laptop.</p>
+          </div>
+          <div class="value">
+            <h3>Komunikasi jelas</h3>
+            <p>Kamu tahu apa yang dikerjakan di setiap tahap.</p>
+          </div>
+          <div class="value">
+            <h3>Mudah dikelola</h3>
+            <p>Kode rapi dan sederhana sehingga mudah diperbarui.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WORKFLOW ============ -->
+    <section class="section section-dark" id="proses">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Alur Kerja</p>
+          <h2>Empat langkah dari ide sampai website online</h2>
+        </div>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step-num">01</span>
+            <h3>Konsultasi</h3>
+            <p>Kita diskusikan tujuan bisnis, target pengunjung, dan kebutuhan website kamu.</p>
+          </li>
+          <li class="step reveal" style="--d:80ms">
+            <span class="step-num">02</span>
+            <h3>Perencanaan Desain</h3>
+            <p>Menyusun struktur halaman, gaya visual, dan konten sebelum mulai dibuat.</p>
+          </li>
+          <li class="step reveal" style="--d:160ms">
+            <span class="step-num">03</span>
+            <h3>Development</h3>
+            <p>Desain diwujudkan menjadi website responsif yang cepat dan rapi.</p>
+          </li>
+          <li class="step reveal" style="--d:240ms">
+            <span class="step-num">04</span>
+            <h3>Revisi dan Publikasi</h3>
+            <p>Kamu mengecek hasilnya, kami perbaiki, lalu website dipublikasikan.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ KONTAK ============ -->
+    <section class="section section-light" id="kontak">
+      <div class="container contact-grid">
+        <div class="contact-text reveal">
+          <p class="eyebrow">Kontak</p>
+          <h2>Ceritakan website yang kamu butuhkan</h2>
+          <p>Hubungi kami lewat WhatsApp atau isi formulir di samping. Konsultasi awal untuk membahas kebutuhanmu.</p>
+
+          <a href="#" class="btn btn-dark" data-wa>
+            <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-5A8.5 8.5 0 1 1 21 11.5z"/></svg>
+            Chat via WhatsApp
+          </a>
+
+          <div class="prepare">
+            <h3>Yang membantu untuk disiapkan</h3>
+            <ul>
+              <li>Nama bisnis dan jenis usaha</li>
+              <li>Tujuan website (promosi, pemesanan, profil)</li>
+              <li>Contoh website yang kamu suka (jika ada)</li>
+            </ul>
+          </div>
+        </div>
+
+        <form class="form-card reveal" id="contactForm" novalidate>
+          <h3>Kirim Pesan</h3>
+
+          <div class="field">
+            <label for="name">Nama</label>
+            <input type="text" id="name" name="name" autocomplete="name" placeholder="Nama kamu" aria-describedby="name-error">
+            <span class="error" id="name-error"></span>
+          </div>
+
+          <div class="field">
+            <label for="business">Nama bisnis <span class="optional">(opsional)</span></label>
+            <input type="text" id="business" name="business" autocomplete="organization" placeholder="Contoh: Kedai Kopi Anda">
+          </div>
+
+          <div class="field">
+            <label for="service">Layanan yang diminati</label>
+            <select id="service" name="service">
+              <option value="Landing Page">Landing Page</option>
+              <option value="Business Website">Business Website</option>
+              <option value="Restaurant Website">Restaurant Website</option>
+              <option value="Portfolio Website">Portfolio Website</option>
+              <option value="Belum yakin, ingin konsultasi dulu">Belum yakin, ingin konsultasi dulu</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="message">Pesan</label>
+            <textarea id="message" name="message" rows="5" placeholder="Ceritakan singkat kebutuhan website kamu" aria-describedby="message-error"></textarea>
+            <span class="error" id="message-error"></span>
+          </div>
+
+          <button type="submit" class="btn btn-dark btn-block">Kirim via WhatsApp</button>
+          <p class="form-note">Formulir ini membuka WhatsApp dengan pesan yang sudah terisi. Tidak ada data yang disimpan di website ini.</p>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#beranda" class="logo" aria-label="iyawendystudio, kembali ke atas">iyawendy<span>studio</span></a>
+          <p>We build digital experiences.</p>
+        </div>
+
+        <nav aria-label="Navigasi footer">
+          <ul class="footer-nav">
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#layanan">Layanan</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#tentang">Tentang</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <p class="footer-copy">© <span id="year">2026</span> iyawendystudio. Hak cipta dilindungi.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
